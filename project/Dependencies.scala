@@ -1,7 +1,7 @@
 import sbt._
 
 object Dependencies {
-  private val awsSdkVersion = "2.57.8"
+  private val awsSdkVersion = "2.57.13"
   private val byteBuddyVersion = "1.18.16"
   private val circeVersion = "0.14.17"
   private lazy val nettyVersion = "4.2.19.Final"
