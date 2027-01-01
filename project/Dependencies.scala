@@ -11,7 +11,7 @@ object Dependencies {
   lazy val byteBuddy = "net.bytebuddy" % "byte-buddy" % byteBuddyVersion
   lazy val byteBuddyAgent = "net.bytebuddy" % "byte-buddy-agent" % byteBuddyVersion
   lazy val catsCore = "org.typelevel" %% "cats-core" % "2.13.0"
-  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.1"
+  lazy val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.2"
   lazy val circeGeneric = "io.circe" %% "circe-generic" % circeVersion
   lazy val circeParser = "io.circe" %% "circe-parser" % circeVersion
   lazy val circe = "io.circe" %% "circe-core" % circeVersion
